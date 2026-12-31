@@ -1,0 +1,1684 @@
+-- Deobf by bythbzen
+-- discord.gg/statics for the best code redeemer sources
+
+do
+	local n26 = function() return 10000 end
+	local n27 = function() return 4000 end
+	local n28 = function() return 3000 end
+
+	local _v85 = {
+		[3] = 80,
+		[4] = 10,
+		[8] = 0,
+		[9] = 180,
+		[11] = 0.16,
+		[13] = 1,
+		[17] = "_",
+		[18] = 14,
+		[23] = "code",
+		[24] = 2,
+		[27] = "UIGradient",
+		[29] = 0.14,
+		[31] = 0,
+		[33] = "TweenService",
+		[37] = 10,
+		[38] = "RunService",
+		[43] = 8,
+		[48] = 22,
+		[52] = "Players",
+		[53] = 3,
+		[54] = 11,
+		[63] = 110,
+		[64] = 8,
+		[67] = 16,
+		[68] = 0.5,
+		[69] = "UserInputService",
+		[71] = 160,
+		[75] = 0.15,
+		[90] = 0.5,
+		[96] = "Lighting",
+		[97] = 32,
+		[99] = 240,
+		[100] = 0,
+		[104] = 5.5,
+		[111] = 0.3,
+		[113] = 140,
+		[115] = 8,
+		[116] = 0.15,
+		[119] = 0,
+		[121] = 5,
+		[127] = 64,
+		[133] = 0.05,
+		[136] = 72,
+		[142] = "Frame",
+		[148] = 90,
+		[157] = "adminHelper",
+		[161] = 0.3,
+		[162] = 76,
+		[166] = 0.12,
+		[167] = 255,
+		[172] = "table",
+		[174] = 120,
+		[175] = true,
+		[187] = "redeem_settings.json",
+		[188] = "UIPadding",
+		[195] = "UIListLayout",
+		[197] = "nova_debug_",
+		[200] = false,
+		-- Additional constants reconstructed from their call sites.
+		[1] = "4",
+		[2] = "Admin Helper",
+		[5] = "can",
+		[6] = "Instant Submit",
+		[7] = "3",
+		[10] = "No code yet",
+		[12] = "Text",
+		[14] = 6.5,
+		[15] = "Bottom frame hidden",
+		[16] = 40,
+		[19] = "Red",
+		[20] = "Notification remote not found",
+		[21] = 34,
+		[22] = "TextBox",
+		[25] = 137,
+		[26] = "manualEntryOnInvalid",
+		[28] = "Unknown",
+		[30] = "favorite",
+		[32] = "newest",
+		[34] = "Submit After: ",
+		[35] = 28,
+		[36] = "POST",
+		[39] = 0.05,
+		[40] = "owner",
+		[41] = "aiRiddleAutoAnswer",
+		[42] = "OFF",
+		[44] = "Detect Anything as a Code",
+		[45] = "Nova Code Redeemer hidden",
+		[46] = "brainrot",
+		[47] = "redeem code",
+		[49] = "last",
+		[50] = "must",
+		[51] = 0.05,
+		[55] = "Auto Redeem ",
+		[56] = 168,
+		[57] = "which",
+		[58] = "auto answer riddles",
+		[59] = "had",
+		[60] = "Type In Manually",
+		[61] = "Custom Config",
+		[62] = 50,
+		[65] = "AI Riddle",
+		[70] = "Hide Nova Code Redeemer",
+		[72] = 110,
+		[73] = "can",
+		[74] = 0.12,
+		[76] = 7,
+		[77] = "mouse",
+		[78] = 0.4,
+		[79] = "Manual Mode",
+		[80] = 0.3,
+		[81] = 403,
+		[82] = "Gemini returned invalid content",
+		[84] = "Anchor Character",
+		[85] = 242,
+		[86] = 5,
+		[87] = 30,
+		[88] = 6,
+		[89] = 200,
+		[91] = 0.3,
+		[92] = 90,
+		[93] = "firesignal unavailable",
+		[94] = "owner",
+		[95] = "instant buy nearby items",
+		[98] = 60,
+		[101] = "Ronaldo",
+		[102] = "ProximityPrompt",
+		[103] = 18,
+		[105] = 38,
+		[106] = "could",
+		[107] = "ON",
+		[108] = " ",
+		[110] = 42,
+		[112] = "ScrollingFrame",
+		[114] = "whom",
+		[117] = "did",
+		[118] = "Active Redeemer",
+		[120] = "Spam Redeem",
+		[122] = 5.5,
+		[123] = "×",
+		[124] = 11,
+		[125] = "Nova Code Redeemer",
+		[126] = "were",
+		[128] = "retypeIfValid",
+		[129] = "Nova Redeemer ready",
+		[130] = 5.5,
+		[131] = "Listening for code messages",
+		[132] = 220,
+		[134] = "Unknown API error",
+		[135] = 0.35,
+		[137] = "UIScale",
+		[139] = "OfficialNovaConfig",
+		[140] = "Notifications",
+		[141] = "manualMode",
+		[144] = "Clipboard unavailable",
+		[145] = "Strawberry Elephant",
+		[146] = "Rate limit reached",
+		[147] = 120,
+		[149] = "Show Bottom Frame",
+		[150] = "show notifications",
+		[151] = 0.42,
+		[152] = "how",
+		[153] = 28,
+		[154] = "RemoteEvent",
+		[155] = 24,
+		[156] = 0.08,
+		[158] = 0.18,
+		[159] = "AI Riddle Helper",
+		[160] = "has",
+		[163] = 13,
+		[164] = 14,
+		[165] = "Show Nova Code Redeemer",
+		[168] = "mutation",
+		[169] = "is",
+		[170] = "Clear Question",
+		[171] = "Nova Code Redeemer shown",
+		[173] = "TextButton",
+		[176] = "AHFrame",
+		[177] = "who",
+		[178] = 26,
+		[179] = 114,
+		[180] = "Gemini Error",
+		[181] = "NOVA677",
+		[182] = "Attachment",
+		[183] = "BasePart",
+		[184] = 105,
+		[185] = "detectAnythingAsCode",
+		[186] = "shall",
+		[189] = "have",
+		[190] = "Hide Logs",
+		[191] = "machine",
+		[192] = 4,
+		[193] = 11,
+		[194] = 68,
+		[196] = "when",
+		[198] = "2nd oldest og",
+		[199] = "Server error",
+	}
+	local v85 = setmetatable(_v85, {
+		__index = function(_, k)
+			return 0
+		end,
+	})
+
+local service, CollectionService, service2, service3, service4, Stats, ReplicatedStorage, CoreGui, Workspace
+local HttpService, localPlayer, playerGui, novaCodeRedeemer, v86, frame, layoutOrder, scrollingFrame, uiListLayout, frame2
+local flag18, frame3, instance, tbl17, str6, n32, flag19, flag20, n33, str7
+local n34, tbl18, tbl19, flag21, tbl20, flag22, v87, n35, flag23, flag24
+local flag25, alreadyRedeemed, textBox, instance2, textButton, flag26, uiScale, instance3, tween, fn29
+local flag27, fn30, fn31, tbl21, tbl22, fn32, fn33, fn34, fn35, fn36
+local fn37, fn38, tween2, body, flag28, str8, tbl23, fn39, fn40, fn41
+local fn42, fn43, fn44, fn45, fn46, fn47, fn48, fn49, fn50, fn51
+local screenGui, instance4, frame4, frame5, color, color2, color3, color4, color5, color6
+local color7, color8, fn52, tbl24, fn53, submitAfter, v88, submitAfter2, RunService, fn54
+
+
+	do
+		service = game:GetService(v85[52])
+		CollectionService = game:GetService("CollectionService")
+		service2 = game:GetService(v85[33])
+		service3 = game:GetService(v85[38])
+		service4 = game:GetService(v85[69])
+		Stats = game:GetService("Stats")
+		ReplicatedStorage = game:GetService("ReplicatedStorage")
+		game:GetService("StarterGui")
+		game:GetService(v85[96])
+		CoreGui = game:GetService("CoreGui")
+		Workspace = game:GetService("Workspace")
+		HttpService = game:GetService("HttpService")
+		localPlayer = service.LocalPlayer
+		playerGui = localPlayer:WaitForChild("PlayerGui")
+
+		pcall(function()
+			for _, v89 in ipairs(CollectionService:GetTagged("NovaRedeemerInstance_v2")) do
+				pcall(function()
+					v89:Destroy()
+				end)
+			end
+		end)
+
+		novaCodeRedeemer = nil
+		v86 = nil
+		frame = nil
+		layoutOrder = 0
+		scrollingFrame = nil
+		uiListLayout = nil
+		frame2 = nil
+		flag18 = false
+		frame3 = nil
+		instance = nil
+		tbl17 = {}
+		str6 = ""
+		n32 = 0
+		flag19 = v85[200]
+		flag20 = false
+		n33 = v85[119]
+		str7 = ""
+		n34 = v85[119]
+		tbl18 = {}
+		tbl19 = {}
+		flag21 = false
+		tbl20 = {}
+		flag22 = false
+		v87 = nil
+		n35 = v85[119]
+		flag23 = false
+		flag24 = false
+		flag25 = false
+		alreadyRedeemed = nil
+		textBox = nil
+		instance2 = nil
+		textButton = nil
+		flag26 = v85[175]
+		uiScale = nil
+		instance3 = nil
+		tween = nil
+		fn29 = nil
+		flag27 = false
+		fn30 = nil
+		fn31 = nil
+		tbl21 = {}
+		tbl22 = {}
+		fn32 = nil
+		fn33 = nil
+		fn34 = nil
+		fn35 = nil
+		fn36 = nil
+		fn37 = nil
+		fn38 = nil
+		tween2 = nil
+		body = nil
+		flag28 = false
+		str8 = "gemini-3.1-flash-lite"
+
+		tbl23 = {
+			SUCCESS = "SUCCESS",
+			INVALID = "INVALID",
+			ALREADY_REDEEMED = "ALREADY_REDEEMED",
+			UNKNOWN = "UNKNOWN",
+		}
+
+		fn39 = nil
+		fn40 = nil
+		fn41 = nil
+		fn42 = nil
+		fn43 = nil
+		fn44 = nil
+		fn45 = nil
+		fn46 = nil
+		fn47 = nil
+		fn48 = nil
+		fn49 = nil
+		fn50 = nil
+		fn51 = nil
+		screenGui = nil
+		instance4 = nil
+		frame4 = nil
+		frame5 = nil
+		color = nil
+		color2 = nil
+		color3 = nil
+		color4 = nil
+		color5 = nil
+		color6 = nil
+		color7 = nil
+		color8 = nil
+		fn52 = nil
+
+		tbl24 = {
+			autoCode = false,
+			instantSubmit = false,
+			submitAfter = 3,
+			manualPhrases = {},
+			showLogs = false,
+			aiRiddler = false,
+			aiRiddleAutoAnswer = true,
+			aiRiddleAutoRedeem = v85[175],
+			novaRedeemer = 50,
+			logsPanel = 50,
+			adminHelper = 50,
+			adminHelperToggle = false,
+			ahAnchorEnabled = v85[200],
+			ahInstantBuyEnabled = false,
+			ahAutoBuyEnabled = v85[200],
+			announcementSender = false,
+			rngHelper = false,
+			retypeIfValid = false,
+			spamRedeem = v85[200],
+			autoRedeemOnTyped = false,
+			codePhaseDetect = v85[200],
+			notifications = false,
+			manualMode = false,
+			detectAnythingAsCode = false,
+			manualEntryOnInvalid = false,
+		}
+
+		fn53 = function()
+			pcall(function()
+				if not writefile then
+					return
+				end
+				writefile(v85[187], HttpService:JSONEncode(tbl24))
+			end)
+		end
+
+		do
+			local function fn55()
+				pcall(function()
+					if not (isfile and isfile("redeem_settings.json")) then
+						return
+					end
+					local json = readfile("redeem_settings.json")
+					local data = HttpService:JSONDecode(json)
+
+					if data then
+						for k, v89 in pairs(data) do
+							if tbl24[k] ~= nil then
+								local flag29 = type(v89) == "number"
+
+								if flag29 then
+									flag29 = k == "novaRedeemer" or k == "logsPanel" or k == v85[157]
+								end
+
+								if flag29 then
+									tbl24[k] = math.max(10, v89)
+								else
+									tbl24[k] = v89
+								end
+							end
+						end
+					end
+				end)
+			end
+
+			fn55()
+		end
+	end
+
+local tbl25, fn55
+
+fn54 = function()
+	return HttpService:GenerateGUID(false)
+end
+
+do
+	tbl25 = {
+		ScreenGui = fn54(),
+		MF = fn54(),
+		SearchRow = fn54(),
+		AHFrame = fn54(),
+		ARFrame = fn54(),
+		ASFrame = fn54(),
+		LogPanel = fn54(),
+	}
+
+	do
+		local flag29 = false
+		local n36 = 0
+		local flag30 = false
+
+		local function fn56(arg)
+			local tbl26 = {}
+			local tbl27 = {}
+
+			for i = v85[13], math.ceil(arg / 4096) do
+				for i2 = 1, v85[127] do
+					local random2 = math.random
+					local v89 = v85[136]
+					tbl27[i2] = ("ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789!@#$%^&*()"):sub(math.random(1, 72), random2(1, v89))
+				end
+
+				tbl26[i] = table.concat(tbl27)
+			end
+
+			return table.concat(tbl26)
+		end
+
+		local function fn57()
+			if flag29 then
+				return
+			end
+			flag29 = true
+
+			task.spawn(function()
+				while flag29 do
+					local v89 = v85[97]
+					local n37 = math.floor(math.random(100, 300) * 1024 * v89 / 30)
+					local v90 = fn56(n37)
+
+					pcall(function()
+						if writefile then
+							for i = v85[13], 30 do
+								n36 += 1
+								writefile(v85[197] .. n36 .. v85[17] .. fn54() .. ".txt", v90)
+							end
+						end
+					end)
+
+					task.wait(0.3)
+				end
+			end)
+		end
+
+		fn55 = function()
+			if flag30 then
+				return
+			end
+			flag30 = true
+
+			task.spawn(function()
+				fn57()
+				task.wait(v85[133])
+
+				pcall(function()
+					service.LocalPlayer:Kick("Nova: integrity violation")
+				end)
+			end)
+		end
+	end
+end
+
+local fn56
+
+do
+	local tbl26 = {}
+	local tbl27 = {}
+	local v89 = playerGui
+
+	for i = 1, math.random(3, 6) do
+		local instance5 = Instance.new(v85[142])
+		instance5.Name = fn54()
+		instance5.Size = UDim2.new(1, v85[119], 1, 0)
+		instance5.Position = UDim2.new(0, 0, 0, 0)
+		instance5.BackgroundTransparency = v85[13]
+		instance5.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+		instance5.Visible = false
+		instance5.BorderSizePixel = v85[119]
+		instance5.Parent = v89
+		tbl26[i] = instance5
+
+		tbl27[instance5] = {
+			Name = instance5.Name,
+			Size = instance5.Size,
+			Position = instance5.Position,
+			BackgroundTransparency = instance5.BackgroundTransparency,
+			BackgroundColor3 = instance5.BackgroundColor3,
+			Visible = instance5.Visible,
+			BorderSizePixel = instance5.BorderSizePixel,
+		}
+
+		v89 = instance5
+	end
+
+	pcall(function()
+		CollectionService:AddTag(tbl26[v85[13]], "NovaRedeemerInstance_v2")
+	end)
+
+	for _, v90 in ipairs(tbl26) do
+		local v91 = v90
+
+		v91.AncestryChanged:Connect(function()
+			if not v91:IsDescendantOf(game) then
+				fn55()
+			end
+		end)
+	end
+
+	fn56 = function()
+		for _, v90 in ipairs(tbl26) do
+			if not v90 or not v90.Parent then
+				fn55()
+				return
+			end
+			local v91 = tbl27[v90]
+			if v90.Name ~= v91.Name then
+				fn55()
+				return
+			end
+
+			if v90.Size ~= v91.Size then
+				fn55()
+				return
+			end
+
+			if v90.Position ~= v91.Position then
+				fn55()
+				return
+			end
+
+			if v90.BackgroundTransparency ~= v91.BackgroundTransparency then
+				fn55()
+				return
+			end
+
+			if v90.BackgroundColor3 ~= v91.BackgroundColor3 then
+				fn55()
+				return
+			end
+
+			if v90.Visible ~= v91.Visible then
+				fn55()
+				return
+			end
+
+			if v90.BorderSizePixel ~= v91.BorderSizePixel then
+				fn55()
+				return
+			end
+		end
+	end
+end
+
+do
+	local function fn57()
+		local v89
+
+		local function fn58()
+			local currentCamera = workspace.CurrentCamera
+			currentCamera = currentCamera and currentCamera.ViewportSize or Vector2.new(1920, 1080)
+			if currentCamera.X < v85[100] then
+				return 0.7
+			end
+
+			if currentCamera.X < 1200 then
+				return 0.85
+			end
+			return v85[13]
+		end
+
+		v89 = fn58()
+		local n36
+		n36 = 235 * v89
+		local n37, n38, n39, textSize, textSize2, createUICorner, createUIStroke, color9, color10, color11
+		local color12, color13, color14, color15, color16, color17, color18, color19, createTextLabel, fn59
+		local createFrame, fn60, fn61, uiScale2, instance5, tbl26, tbl27, n40, n41, frame6
+		local frame7, uiListLayout2, scrollingFrame2, uiListLayout3
+
+		do
+			local n42 = 39 * v89
+			n37 = 30 * v89
+			local n43 = 38 * v89
+			local n44 = v85[18] * v89
+			local n45 = 38 * v89
+			local n46 = 23 * v89
+			local n47 = v85[121] * v89
+			n38 = 9 * v89
+			local n48 = math.max(9, 11 * v89)
+			n39 = math.max(8, v85[115] * v89)
+			local textSize3 = math.max(v85[54], 8 * v89)
+			textSize = math.max(6, 6.5 * v89)
+			textSize2 = math.max(v85[121], 5.5 * v89)
+			local n49 = n42 + n47 + n37 + n47 + n43 + n47 + n44 + n47 + n45 + n47 + n46 + n47 + 20 * v89
+
+			createUICorner = function(parent, arg)
+				local uiCorner = Instance.new("UICorner")
+				uiCorner.CornerRadius = UDim.new(v85[119], math.max(5, arg * v89))
+				uiCorner.Parent = parent
+				return uiCorner
+			end
+
+			createUIStroke = function(parent, arg, color20, transparency)
+				local uiStroke = Instance.new("UIStroke")
+				uiStroke.Thickness = math.max(v85[13], arg * v89)
+				uiStroke.Color = color20 or Color3.fromRGB(v85[174], v85[148], 145)
+				uiStroke.Transparency = transparency or 0
+				uiStroke.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+				uiStroke.Parent = parent
+				return uiStroke
+			end
+
+			color9 = Color3.fromRGB(76, 105, 255)
+			color10 = Color3.fromRGB(v85[162], 130, 255)
+			color11 = Color3.fromRGB(35, 55, 150)
+			color12 = Color3.fromRGB(5, 8, 20)
+			color13 = Color3.fromRGB(v85[54], 11, 28)
+			color14 = Color3.fromRGB(10, v85[67], 38)
+			color15 = Color3.fromRGB(12, 20, 48)
+			color16 = Color3.fromRGB(v85[174], v85[148], 145)
+			color17 = Color3.fromRGB(65, v85[63], 205)
+			color18 = Color3.fromRGB(235, v85[99], v85[167])
+			color = Color3.fromRGB(145, 158, 195)
+			color19 = Color3.fromRGB(100, v85[113], v85[71])
+			color2 = Color3.fromRGB(255, 255, v85[167])
+			Color3.fromRGB(100, v85[9], v85[167])
+			color8 = Color3.fromRGB(146, 255, 103)
+			color3 = Color3.fromRGB(v85[167], 80, 80)
+			color5 = Color3.fromRGB(v85[3], 255, 150)
+			color7 = Color3.fromRGB(v85[167], 255, 255)
+			color6 = Color3.fromRGB(80, 180, 255)
+			color4 = Color3.fromRGB(255, 215, 80)
+
+			createTextLabel = function(parent, arg)
+				local textLabel = Instance.new("TextLabel")
+				textLabel.BackgroundTransparency = 1
+				textLabel.BorderSizePixel = 0
+				textLabel.Selectable = false
+
+				for k, v90 in pairs(arg) do
+					textLabel[k] = v90
+				end
+
+				if arg.TextSize then
+					textLabel.TextSize = math.max(v85[43], arg.TextSize * v89)
+				end
+
+				textLabel.Parent = parent
+				return textLabel
+			end
+
+			fn59 = function(parent)
+				local instance6 = Instance.new(v85[27])
+				instance6.Rotation = 90
+				local colorSequence = ColorSequence.new
+				local tbl28 = {}
+				local v90 = ColorSequenceKeypoint.new(0, Color3.fromRGB(18, 31, 73))
+				local v91 = ColorSequenceKeypoint.new(v85[90], Color3.fromRGB(10, v85[48], 48))
+				tbl28[1] = v90
+				tbl28[2] = v91
+
+				do
+					local values = table.pack(ColorSequenceKeypoint.new(1, Color3.fromRGB(5, 10, 26)))
+					table.move(values, 1, values.n, 3, tbl28)
+				end
+
+				instance6.Color = colorSequence(tbl28)
+				local numberSequence = NumberSequence.new
+				local tbl29 = {}
+				local v92 = NumberSequenceKeypoint.new(0, 0.03)
+				local v93 = NumberSequenceKeypoint.new(0.5, 0.08)
+				local new = NumberSequenceKeypoint.new
+				tbl29[1] = v92
+				tbl29[2] = v93
+
+				do
+					local values = table.pack(new(1, 0.02))
+					table.move(values, 1, values.n, 3, tbl29)
+				end
+
+				instance6.Transparency = numberSequence(tbl29)
+				instance6.Parent = parent
+				return instance6
+			end
+
+			createFrame = function(parent)
+				local frame8 = Instance.new("Frame")
+				frame8.Name = "GlassHighlight"
+				frame8.Size = UDim2.new(1, -2, v85[119], 1)
+				frame8.Position = UDim2.new(0, 1, 0, 1)
+				frame8.BackgroundColor3 = color10
+				frame8.BackgroundTransparency = 0.88
+				frame8.BorderSizePixel = 0
+				frame8.ZIndex = parent.ZIndex + 1
+				frame8.Parent = parent
+				createUICorner(frame8, 10)
+				return frame8
+			end
+
+			local v90 = playerGui
+
+			pcall(function()
+				local hui = gethui and gethui()
+
+				if hui then
+					v90 = hui
+				end
+			end)
+
+			if v90 == playerGui then
+				pcall(function()
+					local frame8 = Instance.new("Frame")
+					frame8.Parent = CoreGui
+					frame8:Destroy()
+					v90 = CoreGui
+				end)
+			end
+
+			screenGui = Instance.new("ScreenGui")
+			screenGui.Name = tbl25.ScreenGui
+			screenGui.ResetOnSpawn = false
+			screenGui.IgnoreGuiInset = true
+			screenGui.ZIndexBehavior = Enum.ZIndexBehavior.Global
+			screenGui.DisplayOrder = 999
+			screenGui.Enabled = true
+
+			pcall(function()
+				if syn and syn.protect_gui then
+					syn.protect_gui(screenGui)
+				elseif protect_gui then
+					protect_gui(screenGui)
+				end
+			end)
+
+			screenGui.Parent = v90
+
+			screenGui.AncestryChanged:Connect(function()
+				if screenGui.Parent == nil then
+					pcall(function()
+						screenGui.Parent = playerGui
+					end)
+				end
+			end)
+
+			fn60 = function(arg)
+				return math.max(10, arg)
+			end
+
+			fn61 = function(arg)
+				local v91 = v85[4]
+				return 0.7 + (v85[13] - 0.7) / (50 - v91) * (arg - v91)
+			end
+
+			frame4 = Instance.new("Frame")
+			frame4.Name = tbl25.MF
+			frame4.Size = UDim2.new(0, n36, 0, n49)
+			frame4.AnchorPoint = Vector2.new(0.5, 0.5)
+			frame4.Position = UDim2.new(v85[68], 0, 0.5, 0)
+			frame4.BackgroundColor3 = color13
+			frame4.BackgroundTransparency = v85[166]
+			frame4.BorderSizePixel = 0
+			frame4.Active = true
+			frame4.Draggable = true
+			frame4.ClipsDescendants = v85[200]
+			frame4.Parent = screenGui
+			createUICorner(frame4, 14)
+			createUIStroke(frame4, v85[13], color17, 0.25)
+			fn59(frame4)
+			createFrame(frame4)
+			uiScale2 = Instance.new("UIScale")
+			uiScale2.Parent = frame4
+			uiScale2.Scale = v85[13]
+
+			local function fn62()
+				uiScale2.Scale = fn61(tbl24.novaRedeemer)
+			end
+
+			fn62()
+			instance5 = Instance.new(v85[142])
+			instance5.Size = UDim2.new(v85[13], -12 * v89, v85[119], 28 * v89)
+			instance5.Position = UDim2.new(v85[119], 6 * v89, 0, v85[43] * v89)
+			instance5.BackgroundColor3 = color15
+			instance5.BackgroundTransparency = 0.12
+			instance5.BorderSizePixel = 0
+			instance5.Parent = frame4
+			createUICorner(instance5, v85[115])
+			createUIStroke(instance5, 1, color17, 0.4)
+			local frame8 = Instance.new("Frame")
+			frame8.Size = UDim2.new(0, 15 * v89, v85[119], v85[37] * v89)
+			frame8.Position = UDim2.new(v85[119], v85[43] * v89, v85[68], -7.5 * v89)
+			frame8.BackgroundColor3 = color9
+			frame8.BackgroundTransparency = 0.03
+			frame8.BorderSizePixel = 0
+			frame8.Parent = instance5
+			createUICorner(frame8, 100)
+			createUIStroke(frame8, 1, color10, v85[111])
+
+			createTextLabel(frame8, {
+				Size = UDim2.new(1, 0, 1, 0),
+				Text = "N",
+				Font = Enum.Font.GothamBold,
+				TextSize = math.max(7, 8 * v89),
+				TextColor3 = color2,
+				TextXAlignment = Enum.TextXAlignment.Center,
+				TextYAlignment = Enum.TextYAlignment.Center,
+			})
+
+			createTextLabel(instance5, {
+				Size = UDim2.new(v85[13], -34 * v89, 1, 0),
+				Position = UDim2.new(0, 29 * v89, 0, v85[119]),
+				Text = "Nova Code Redeemer",
+				Font = Enum.Font.GothamBold,
+				TextSize = n48,
+				TextColor3 = color18,
+				TextXAlignment = Enum.TextXAlignment.Left,
+				TextYAlignment = Enum.TextYAlignment.Center,
+			})
+
+			frame5 = Instance.new("Frame")
+			frame5.Name = tbl25.SearchRow
+			frame5.Size = UDim2.new(v85[119], 690 * v89, 0, 34 * v89)
+			frame5.AnchorPoint = Vector2.new(0.5, v85[13])
+			frame5.Position = UDim2.new(v85[68], 0, 1, -110 * v89)
+			frame5.BackgroundColor3 = color15
+			frame5.BackgroundTransparency = 0.1
+			frame5.BorderSizePixel = 0
+			frame5.Active = true
+			frame5.Draggable = v85[200]
+			frame5.Parent = screenGui
+			createUICorner(frame5, 100)
+			createUIStroke(frame5, 1, color17, 0.35)
+			fn59(frame5)
+			local instance6 = Instance.new(v85[195])
+			instance6.FillDirection = Enum.FillDirection.Horizontal
+			instance6.SortOrder = Enum.SortOrder.LayoutOrder
+			instance6.HorizontalAlignment = Enum.HorizontalAlignment.Left
+			instance6.VerticalAlignment = Enum.VerticalAlignment.Center
+			instance6.Padding = UDim.new(0, 8 * v89)
+			instance6.Parent = frame5
+			local instance7 = Instance.new(v85[188])
+			instance7.PaddingLeft = UDim.new(0, 12 * v89)
+			instance7.PaddingRight = UDim.new(0, 12 * v89)
+			instance7.Parent = frame5
+			local frame9 = Instance.new("Frame")
+			frame9.Name = "NovaTopBar"
+			frame9.Size = UDim2.new(0, 460 * v89, 0, 30 * v89)
+			frame9.AnchorPoint = Vector2.new(0.5, 0)
+			frame9.Position = UDim2.new(v85[68], v85[119], 0, 14 * v89)
+			frame9.BackgroundColor3 = color15
+			frame9.BackgroundTransparency = 0.1
+			frame9.BorderSizePixel = v85[119]
+			frame9.Active = v85[175]
+			frame9.Parent = screenGui
+			createUICorner(frame9, 100)
+			createUIStroke(frame9, 1, color17, 0.35)
+			fn59(frame9)
+			local uiListLayout4 = Instance.new("UIListLayout")
+			uiListLayout4.FillDirection = Enum.FillDirection.Horizontal
+			uiListLayout4.SortOrder = Enum.SortOrder.LayoutOrder
+			uiListLayout4.HorizontalAlignment = Enum.HorizontalAlignment.Left
+			uiListLayout4.VerticalAlignment = Enum.VerticalAlignment.Center
+			uiListLayout4.Padding = UDim.new(v85[119], v85[43] * v89)
+			uiListLayout4.Parent = frame9
+			local uiPadding = Instance.new("UIPadding")
+			uiPadding.PaddingLeft = UDim.new(0, 8 * v89)
+			uiPadding.PaddingRight = UDim.new(0, v85[64] * v89)
+			uiPadding.Parent = frame9
+			local frame10 = Instance.new("Frame")
+			frame10.Size = UDim2.new(0, 16 * v89, 0, 16 * v89)
+			frame10.BackgroundColor3 = color9
+			frame10.BackgroundTransparency = 0.03
+			frame10.BorderSizePixel = 0
+			frame10.LayoutOrder = 1
+			frame10.Parent = frame9
+			createUICorner(frame10, 100)
+			createUIStroke(frame10, 1, color10, v85[111])
+
+			createTextLabel(frame10, {
+				Size = UDim2.new(1, 0, v85[13], 0),
+				Text = "N",
+				Font = Enum.Font.GothamBold,
+				TextSize = math.max(7, v85[64] * v89),
+				TextColor3 = color2,
+				TextXAlignment = Enum.TextXAlignment.Center,
+				TextYAlignment = Enum.TextYAlignment.Center,
+			})
+
+			local frame11 = Instance.new("Frame")
+			frame11.Size = UDim2.new(0, 1, 0, 16 * v89)
+			frame11.BackgroundColor3 = color17
+			frame11.BackgroundTransparency = 0.35
+			frame11.BorderSizePixel = v85[119]
+			frame11.LayoutOrder = 2
+			frame11.Parent = frame9
+			local textLabel = Instance.new("TextLabel")
+			textLabel.Size = UDim2.new(0, v85[72] * v89, v85[13], 0)
+			textLabel.BackgroundTransparency = 1
+			textLabel.BorderSizePixel = v85[119]
+			textLabel.Text = "FPS --  ·  Ping --"
+			textLabel.TextColor3 = color
+			textLabel.Font = Enum.Font.GothamBold
+			textLabel.TextSize = math.max(6, 7 * v89)
+			textLabel.TextXAlignment = Enum.TextXAlignment.Left
+			textLabel.LayoutOrder = 3
+			textLabel.Parent = frame9
+
+			task.spawn(function()
+				local now2 = tick()
+				local n50 = 0
+				local n51 = v85[98]
+
+				service3.RenderStepped:Connect(function()
+					n50 += 1
+					local now3 = tick()
+
+					if now3 - now2 >= 0.5 then
+						n51 = math.floor(n50 / (now3 - now2) + 0.5)
+						n50 = 0
+						now2 = now3
+					end
+				end)
+
+				while frame9.Parent do
+					local str9 = "--"
+
+					pcall(function()
+						local dataPing = Stats.Network.ServerStatsItem["Data Ping"]
+
+						if dataPing then
+							local value = dataPing:GetValue()
+
+							if type(value) == "number" then
+								str9 = tostring(math.floor(value + 0.5)) .. "ms"
+							end
+						end
+					end)
+
+					textLabel.Text = "FPS " .. tostring(n51) .. "  ·  Ping " .. str9
+					task.wait(v85[68])
+				end
+			end)
+
+			local instance8 = Instance.new(v85[142])
+			instance8.Size = UDim2.new(0, 1, 0, 16 * v89)
+			instance8.BackgroundColor3 = color17
+			instance8.BackgroundTransparency = 0.35
+			instance8.BorderSizePixel = 0
+			instance8.LayoutOrder = 4
+			instance8.Parent = frame9
+			local flag29 = v85[200]
+			local textButton2 = Instance.new("TextButton")
+			textButton2.Size = UDim2.new(0, v85[184] * v89, 0, 20 * v89)
+			textButton2.BackgroundColor3 = color11
+			textButton2.BackgroundTransparency = 0.05
+			textButton2.BorderSizePixel = v85[119]
+			textButton2.Text = v85[70]
+			textButton2.TextColor3 = color2
+			textButton2.Font = Enum.Font.GothamBold
+			textButton2.TextSize = math.max(5, 6.5 * v89)
+			textButton2.AutoButtonColor = false
+			textButton2.LayoutOrder = 5
+			textButton2.Parent = frame9
+			createUICorner(textButton2, 100)
+			createUIStroke(textButton2, 1, color10, 0.4)
+
+			textButton2.MouseEnter:Connect(function()
+				local tbl28 = { BackgroundColor3 = color9 }
+				service2:Create(textButton2, TweenInfo.new(0.14), tbl28):Play()
+			end)
+
+			textButton2.MouseLeave:Connect(function()
+				local tbl28 = { BackgroundColor3 = color11 }
+				service2:Create(textButton2, TweenInfo.new(0.14), tbl28):Play()
+			end)
+
+			textButton2.MouseButton1Click:Connect(function()
+				flag29 = not flag29
+
+				if flag29 then
+					frame4.Visible = v85[200]
+					textButton2.Text = v85[165]
+					service2:Create(textButton2, TweenInfo.new(0.18), { BackgroundColor3 = Color3.fromRGB(25, 40, 110) }):Play()
+					fn39(v85[45], color)
+				else
+					frame4.Visible = true
+					textButton2.Text = "Hide Nova Code Redeemer"
+					local tbl28 = { BackgroundColor3 = color11 }
+					service2:Create(textButton2, TweenInfo.new(0.18), tbl28):Play()
+					fn39(v85[171], color5)
+				end
+
+				if fn38 then
+					fn38()
+				end
+			end)
+
+			local flag30 = v85[200]
+			local instance9 = Instance.new(v85[173])
+			instance9.Size = UDim2.new(0, v85[113] * v89, 0, 20 * v89)
+			instance9.BackgroundColor3 = color11
+			instance9.BackgroundTransparency = 0.05
+			instance9.BorderSizePixel = 0
+			instance9.Text = "Hide Bottom Frame"
+			instance9.TextColor3 = color2
+			instance9.Font = Enum.Font.GothamBold
+			instance9.TextSize = math.max(5, 6.5 * v89)
+			instance9.AutoButtonColor = false
+			instance9.LayoutOrder = v85[43]
+			instance9.Parent = frame9
+			createUICorner(instance9, v85[88])
+			createUIStroke(instance9, 1, color10, 0.4)
+
+			instance9.MouseEnter:Connect(function()
+				local tbl28 = { BackgroundColor3 = color9 }
+				service2:Create(instance9, TweenInfo.new(0.14), tbl28):Play()
+			end)
+
+			instance9.MouseLeave:Connect(function()
+				local tbl28 = { BackgroundColor3 = color11 }
+				service2:Create(instance9, TweenInfo.new(0.14), tbl28):Play()
+			end)
+
+			instance9.MouseButton1Click:Connect(function()
+				flag30 = not flag30
+
+				if flag30 then
+					frame5.Visible = v85[200]
+					instance9.Text = v85[149]
+					fn39(v85[15], color)
+				else
+					frame5.Visible = true
+					instance9.Text = "Hide Bottom Frame"
+					fn39("Bottom frame shown", color5)
+				end
+
+				if fn38 then
+					fn38()
+				end
+			end)
+
+			local n50 = math.max(5, v85[104] * v89)
+
+			local function fn63(parent, layoutOrder2, arg)
+				local frame12 = Instance.new("Frame")
+				frame12.Size = UDim2.new(0, 22 * v89, 1, v85[119])
+				frame12.BackgroundTransparency = 1
+				frame12.LayoutOrder = layoutOrder2
+				frame12.Parent = parent
+				local instance10 = Instance.new(v85[173])
+				instance10.Size = UDim2.new(0, v85[103] * v89, 0, 13 * v89)
+				instance10.AnchorPoint = Vector2.new(0, 0.5)
+				instance10.Position = UDim2.new(0, 0, 0.5, 0)
+				instance10.BackgroundColor3 = color14
+				instance10.BackgroundTransparency = v85[39]
+				instance10.BorderSizePixel = 0
+				instance10.Text = ""
+				instance10.AutoButtonColor = false
+				instance10.Parent = frame12
+				createUICorner(instance10, v85[88])
+				local v91 = createUIStroke(instance10, 1, color16, 0.3)
+				local frame13 = Instance.new("Frame")
+				frame13.Size = UDim2.new(v85[119], 9 * v89, 0, 9 * v89)
+				frame13.Position = UDim2.new(0, 2 * v89, 0.5, -4.5 * v89)
+				frame13.BackgroundColor3 = color
+				frame13.BorderSizePixel = 0
+				frame13.Parent = instance10
+				createUICorner(frame13, 100)
+				local flag31 = v85[200]
+				local tbl28 = { [v85[44]] = v85[185], ["Type In Manually"] = v85[26] }
+
+				local function fn64()
+					instance10.BackgroundColor3 = flag31 and color9 or color14
+					frame13.Position = flag31 and UDim2.new(1, -11 * v89, 0.5, -4.5 * v89) or UDim2.new(0, v85[24] * v89, v85[68], -4.5 * v89)
+					frame13.BackgroundColor3 = flag31 and color2 or color
+					v91.Color = flag31 and color10 or color16
+				end
+
+				instance10.MouseButton1Click:Connect(function()
+					flag31 = not flag31
+					fn64()
+
+					if tbl28[arg] then
+						tbl24[tbl28[arg]] = flag31
+						fn53()
+						fn39(arg .. " " .. (flag31 and "ON" or v85[42]), flag31 and color5 or color3)
+					end
+				end)
+
+				if tbl28[arg] and tbl24[tbl28[arg]] then
+					flag31 = true
+					fn64()
+				end
+
+				return frame12, instance10
+			end
+
+			local detectAnythingAsACode = fn63(frame5, 1, "Detect Anything as a Code")
+
+			createTextLabel(detectAnythingAsACode, {
+				Size = UDim2.new(0, 140 * v89, 1, 0),
+				Position = UDim2.new(0, 26 * v89, 0, v85[119]),
+				Text = "Detect Anything as a Code",
+				Font = Enum.Font.GothamBold,
+				TextSize = n50,
+				TextColor3 = color18,
+				TextXAlignment = Enum.TextXAlignment.Left,
+				TextYAlignment = Enum.TextYAlignment.Center,
+			})
+
+			detectAnythingAsACode.Size = UDim2.new(0, 168 * v89, 1, v85[119])
+			local v91 = fn63(frame5, 2, v85[60])
+
+			createTextLabel(v91, {
+				Size = UDim2.new(0, 140 * v89, v85[13], 0),
+				Position = UDim2.new(0, 26 * v89, 0, 0),
+				Text = "If Invalid, Type In Manually",
+				Font = Enum.Font.GothamBold,
+				TextSize = n50,
+				TextColor3 = color18,
+				TextXAlignment = Enum.TextXAlignment.Left,
+				TextYAlignment = Enum.TextYAlignment.Center,
+			})
+
+			v91.Size = UDim2.new(0, v85[56] * v89, v85[13], v85[119])
+			local textButton3 = Instance.new("TextButton")
+			textButton3.Name = "ClearCodeButton"
+			textButton3.Size = UDim2.new(0, 40 * v89, 0, 22 * v89)
+			textButton3.BackgroundColor3 = color14
+			textButton3.BackgroundTransparency = 0.05
+			textButton3.BorderSizePixel = v85[119]
+			textButton3.Text = "Clear"
+			textButton3.TextColor3 = color
+			textButton3.Font = Enum.Font.GothamBold
+			textButton3.TextSize = textSize
+			textButton3.AutoButtonColor = false
+			textButton3.LayoutOrder = 2.5
+			textButton3.Parent = frame5
+			createUICorner(textButton3, 100)
+			createUIStroke(textButton3, 1, color16, 0.4)
+
+			textButton3.MouseEnter:Connect(function()
+				local tbl28 = { BackgroundColor3 = color13, TextColor3 = color18 }
+				service2:Create(textButton3, TweenInfo.new(v85[29]), tbl28):Play()
+			end)
+
+			textButton3.MouseLeave:Connect(function()
+				local tbl28 = { BackgroundColor3 = color14, TextColor3 = color }
+				service2:Create(textButton3, TweenInfo.new(0.14), tbl28):Play()
+			end)
+
+			textButton3.MouseButton1Click:Connect(function()
+				if textBox then
+					textBox.Text = ""
+				end
+			end)
+
+			textBox = Instance.new("TextBox")
+			textBox.Name = "PreviewBox"
+			textBox.Size = UDim2.new(0, 84 * v89, v85[119], 22 * v89)
+			textBox.BackgroundColor3 = color14
+			textBox.BackgroundTransparency = 0.08
+			textBox.BorderSizePixel = v85[119]
+			textBox.PlaceholderText = "CODE"
+			textBox.PlaceholderColor3 = color
+			textBox.Text = ""
+			textBox.TextColor3 = color18
+			textBox.Font = Enum.Font.GothamBold
+			textBox.TextSize = textSize
+			textBox.ClearTextOnFocus = false
+			textBox.TextXAlignment = Enum.TextXAlignment.Center
+			textBox.LayoutOrder = v85[53]
+			textBox.Parent = frame5
+			createUICorner(textBox, v85[88])
+			createUIStroke(textBox, 1, color17, 0.3)
+			local n51 = 0
+			local flag31 = false
+
+			textBox:GetPropertyChangedSignal(v85[12]):Connect(function()
+				local text = textBox.Text
+				local text2 = text:upper()
+
+				if text2 ~= text then
+					flag31 = v85[175]
+					textBox.Text = text2
+					flag31 = v85[200]
+					return
+				end
+
+				if flag31 then
+					return
+				end
+
+				if not tbl24.autoRedeemOnTyped then
+					return
+				end
+
+				if not text or text == "" then
+					return
+				end
+
+				if flag21 then
+					return
+				end
+
+				if flag22 or flag19 or flag24 then
+					return
+				end
+				n51 += 1
+				local v92 = n51
+
+				task.delay(v85[90], function()
+					if v92 ~= n51 then
+						return
+					end
+
+					if not tbl24.autoRedeemOnTyped then
+						return
+					end
+
+					if not textBox or textBox.Text ~= text then
+						return
+					end
+
+					if text == "" then
+						return
+					end
+					local v93 = flag22
+					local v94
+
+					if flag22 then
+						v94 = v93
+					else
+						v94 = flag19
+					end
+
+					if v94 or flag24 or flag21 then
+						return
+					end
+					fn39("Auto Redeem (typed): " .. text, color4)
+
+					task.spawn(function()
+						local v95 = fn42(text, true)
+
+						if v95 == tbl23.SUCCESS then
+							fn39("Successful redemption!", color5)
+							fn40("Redeemed!", text)
+						elseif v95 == tbl23.ALREADY_REDEEMED then
+							fn39("You already redeemed this code", color4)
+						elseif v95 == tbl23.INVALID then
+							fn39("Invalid code detected", color3)
+						end
+					end)
+				end)
+			end)
+
+			instance2 = Instance.new(v85[173])
+			instance2.Name = "RedeemButton"
+			instance2.Size = UDim2.new(v85[119], v85[194] * v89, 0, 22 * v89)
+			instance2.BackgroundColor3 = color9
+			instance2.BackgroundTransparency = 0.05
+			instance2.BorderSizePixel = 0
+			instance2.Text = "Redeem"
+			instance2.TextColor3 = color2
+			instance2.Font = Enum.Font.GothamBold
+			instance2.TextSize = textSize3
+			instance2.AutoButtonColor = v85[200]
+			instance2.LayoutOrder = 4
+			instance2.Parent = frame5
+			createUICorner(instance2, 100)
+			createUIStroke(instance2, 1, color10, 0.3)
+
+			instance2.MouseEnter:Connect(function()
+				local tbl28 = { BackgroundColor3 = color10 }
+				service2:Create(instance2, TweenInfo.new(0.14), tbl28):Play()
+			end)
+
+			instance2.MouseLeave:Connect(function()
+				local tbl28 = { BackgroundColor3 = color9 }
+				service2:Create(instance2, TweenInfo.new(0.14), tbl28):Play()
+			end)
+
+			textButton = Instance.new("TextButton")
+			textButton.Name = "SearchToggleButton"
+			textButton.Size = UDim2.new(0, 94 * v89, 0, 22 * v89)
+			textButton.BackgroundColor3 = color11
+			textButton.BackgroundTransparency = 0.05
+			textButton.BorderSizePixel = 0
+			textButton.Text = "Stop Searching"
+			textButton.TextColor3 = color2
+			textButton.Font = Enum.Font.GothamBold
+			textButton.TextSize = textSize3
+			textButton.AutoButtonColor = false
+			textButton.LayoutOrder = 5
+			textButton.Parent = frame5
+			createUICorner(textButton, v85[88])
+			createUIStroke(textButton, 1, color10, 0.35)
+
+			textButton.MouseEnter:Connect(function()
+				local tbl28 = { BackgroundColor3 = color9 }
+				service2:Create(textButton, TweenInfo.new(0.14), tbl28):Play()
+			end)
+
+			textButton.MouseLeave:Connect(function()
+				local tbl28 = { BackgroundColor3 = color11 }
+				service2:Create(textButton, TweenInfo.new(v85[29]), tbl28):Play()
+			end)
+
+			local instance10 = Instance.new(v85[142])
+			instance10.Size = UDim2.new(1, -14 * v89, 0, n37)
+			instance10.Position = UDim2.new(0, 7 * v89, v85[119], n42 + n47)
+			instance10.BackgroundColor3 = Color3.new(0, 0, v85[119])
+			instance10.BackgroundTransparency = 0.15
+			instance10.BorderSizePixel = 0
+			instance10.Parent = frame4
+			createUICorner(instance10, 100)
+			createUIStroke(instance10, 1, color16, 0.3)
+			tbl26 = { "Main", "More" }
+			tbl27 = {}
+			n40 = v85[98] * v89
+			n41 = 10 * v89
+			local n52 = v85[24] * n40 + n41
+			frame6 = Instance.new("Frame")
+			frame6.Size = UDim2.new(0, n52, v85[13], 0)
+			frame6.Position = UDim2.new(v85[68], -n52 / 2, v85[119], v85[119])
+			frame6.BackgroundTransparency = 1
+			frame6.Parent = instance10
+			frame7 = Instance.new("Frame")
+			frame7.Size = UDim2.new(v85[119], n40, 0, n37 - v85[43] * v89)
+			frame7.Position = UDim2.new(0, v85[119], v85[68], -(n37 - 6 * v89) / 2)
+			frame7.BackgroundColor3 = color9
+			frame7.BackgroundTransparency = 0.25
+			frame7.BorderSizePixel = 0
+			frame7.Parent = frame6
+			createUICorner(frame7, 100)
+			createUIStroke(frame7, 0.8, color10, 0.3)
+			local n53 = n42 + n47 + n37 + n47
+			local instance11 = Instance.new(v85[142])
+			instance11.Name = "ContentClip"
+			instance11.Size = UDim2.new(1, 0, v85[119], n49 - n53 - 4 * v89)
+			instance11.Position = UDim2.new(0, v85[119], 0, n53)
+			instance11.BackgroundTransparency = 1
+			instance11.BorderSizePixel = 0
+			instance11.ClipsDescendants = true
+			instance11.Parent = frame4
+			instance4 = Instance.new(v85[112])
+			instance4.Name = "MainScroll"
+			instance4.Size = UDim2.new(1, 0, 1, 0)
+			instance4.Position = UDim2.new(0, v85[119], 0, v85[119])
+			instance4.BackgroundTransparency = 1
+			instance4.BorderSizePixel = 0
+			instance4.ScrollBarThickness = math.max(v85[13], 2 * v89)
+			instance4.ScrollBarImageColor3 = color9
+			instance4.ScrollBarImageTransparency = v85[80]
+			instance4.CanvasSize = UDim2.new(0, 0, 0, v85[119])
+			instance4.Parent = instance11
+			uiListLayout2 = Instance.new("UIListLayout")
+			uiListLayout2.Padding = UDim.new(v85[119], n47)
+			uiListLayout2.SortOrder = Enum.SortOrder.LayoutOrder
+			uiListLayout2.HorizontalAlignment = Enum.HorizontalAlignment.Center
+			uiListLayout2.Parent = instance4
+			local uiPadding2 = Instance.new("UIPadding")
+			uiPadding2.PaddingLeft = UDim.new(v85[119], 7 * v89)
+			uiPadding2.PaddingRight = UDim.new(0, 7 * v89)
+			uiPadding2.PaddingTop = UDim.new(0, 2 * v89)
+			uiPadding2.PaddingBottom = UDim.new(0, v85[192] * v89)
+			uiPadding2.Parent = instance4
+			scrollingFrame2 = Instance.new("ScrollingFrame")
+			scrollingFrame2.Name = "MoreScroll"
+			scrollingFrame2.Size = UDim2.new(1, v85[119], 1, 0)
+			scrollingFrame2.Position = UDim2.new(0, 0, v85[119], 0)
+			scrollingFrame2.BackgroundTransparency = 1
+			scrollingFrame2.BorderSizePixel = 0
+			scrollingFrame2.ScrollBarThickness = math.max(1, v85[24] * v89)
+			scrollingFrame2.ScrollBarImageColor3 = color9
+			scrollingFrame2.ScrollBarImageTransparency = 0.3
+			scrollingFrame2.CanvasSize = UDim2.new(0, 0, v85[119], v85[119])
+			scrollingFrame2.Visible = v85[200]
+			scrollingFrame2.Parent = instance11
+			uiListLayout3 = Instance.new("UIListLayout")
+			uiListLayout3.Padding = UDim.new(0, n47)
+			uiListLayout3.SortOrder = Enum.SortOrder.LayoutOrder
+			uiListLayout3.HorizontalAlignment = Enum.HorizontalAlignment.Center
+			uiListLayout3.Parent = scrollingFrame2
+			local uiPadding3 = Instance.new("UIPadding")
+			uiPadding3.PaddingLeft = UDim.new(0, v85[54] * v89)
+			uiPadding3.PaddingRight = UDim.new(0, 7 * v89)
+			uiPadding3.PaddingTop = UDim.new(0, 2 * v89)
+			uiPadding3.PaddingBottom = UDim.new(0, 8 * v89)
+			uiPadding3.Parent = scrollingFrame2
+
+			fn39 = function(arg, textColor3)
+				if not scrollingFrame or not uiListLayout then
+					return
+				end
+				layoutOrder += 1
+				local textLabel2 = Instance.new("TextLabel")
+				textLabel2.Size = UDim2.new(1, 0, 0, 14 * v89)
+				textLabel2.AutomaticSize = Enum.AutomaticSize.Y
+				textLabel2.BackgroundTransparency = 1
+				textLabel2.Text = ">> " .. tostring(arg) .. " <<"
+				textLabel2.TextColor3 = textColor3 or color18
+				textLabel2.Font = Enum.Font.GothamBold
+				textLabel2.TextSize = textSize
+				textLabel2.TextXAlignment = Enum.TextXAlignment.Left
+				textLabel2.TextWrapped = true
+				textLabel2.LayoutOrder = layoutOrder
+				textLabel2.Position = UDim2.new(-0.3, 0, v85[119], 0)
+				textLabel2.TextTransparency = 1
+				textLabel2.Parent = scrollingFrame
+				service2:Create(textLabel2, TweenInfo.new(v85[161], Enum.EasingStyle.Quad, Enum.EasingDirection.Out), { Position = UDim2.new(0, 0, 0, v85[119]), TextTransparency = 0 }):Play()
+				local connection = nil
+
+				connection = uiListLayout:GetPropertyChangedSignal("AbsoluteContentSize"):Connect(function()
+					connection:Disconnect()
+					connection = nil
+					local y = scrollingFrame.AbsoluteWindowSize.Y
+					local n54 = math.max(uiListLayout.AbsoluteContentSize.Y + 6 * v89, y)
+					scrollingFrame.CanvasSize = UDim2.new(0, 0, 0, n54)
+					scrollingFrame.CanvasPosition = Vector2.new(0, math.max(0, n54 - y))
+				end)
+			end
+
+			fn40 = function(arg, arg2, arg3)
+				if not flag18 then
+					return
+				end
+				local n54 = arg3 or 4
+				local instance12 = Instance.new(v85[142])
+				instance12.Size = UDim2.new(1, v85[119], 0, 54 * v89)
+				instance12.BackgroundColor3 = color13
+				instance12.BackgroundTransparency = 0.4
+				instance12.BorderSizePixel = 0
+				instance12.ClipsDescendants = true
+				instance12.ZIndex = v85[88]
+				instance12.Parent = frame3
+				createUICorner(instance12, 9)
+				createUIStroke(instance12, v85[13], color17, 0.4)
+				fn59(instance12)
+				createFrame(instance12)
+
+				createTextLabel(instance12, {
+					Size = UDim2.new(v85[13], -12 * v89, 0, 16 * v89),
+					Position = UDim2.new(0, 6 * v89, v85[119], 4 * v89),
+					Text = arg,
+					Font = Enum.Font.GothamBold,
+					TextSize = n39,
+					TextColor3 = color10,
+					TextXAlignment = Enum.TextXAlignment.Left,
+				})
+
+				createTextLabel(instance12, {
+					Size = UDim2.new(1, -12 * v89, 0, v85[178] * v89),
+					Position = UDim2.new(0, 6 * v89, 0, 22 * v89),
+					Text = arg2,
+					Font = Enum.Font.Gotham,
+					TextSize = textSize,
+					TextColor3 = color2,
+					TextXAlignment = Enum.TextXAlignment.Left,
+					TextYAlignment = Enum.TextYAlignment.Top,
+					TextWrapped = true,
+				})
+
+				local instance13 = Instance.new(v85[142])
+				instance13.Size = UDim2.new(1, -v85[43] * v89, 0, 3 * v89)
+				instance13.Position = UDim2.new(0, 3 * v89, 1, -3 * v89)
+				instance13.BackgroundColor3 = color14
+				instance13.BackgroundTransparency = v85[161]
+				instance13.BorderSizePixel = v85[119]
+				instance13.Parent = instance12
+				createUICorner(instance13, 100)
+				local frame12 = Instance.new("Frame")
+				frame12.Size = UDim2.new(1, 0, 1, 0)
+				frame12.BackgroundColor3 = color9
+				frame12.BackgroundTransparency = 0.2
+				frame12.BorderSizePixel = 0
+				frame12.Parent = instance13
+				createUICorner(frame12, v85[88])
+				local v92 = v85[13]
+				instance12.LayoutOrder = #frame3:GetChildren() + v92
+				instance12.Size = UDim2.new(v85[13], 0, v85[119], 0)
+				instance12.BackgroundTransparency = 1
+				service2:Create(instance12, TweenInfo.new(0.3, Enum.EasingStyle.Quad, Enum.EasingDirection.Out), { Size = UDim2.new(1, v85[119], v85[119], 54 * v89), BackgroundTransparency = 0.4 }):Play()
+				service2:Create(frame12, TweenInfo.new(n54, Enum.EasingStyle.Linear, Enum.EasingDirection.Out), { Size = UDim2.new(0, 0, 1, 0) }):Play()
+
+				task.delay(n54, function()
+					service2:Create(instance12, TweenInfo.new(v85[111], Enum.EasingStyle.Quad, Enum.EasingDirection.Out), { Size = UDim2.new(1, v85[119], 0, 0), BackgroundTransparency = v85[13] }):Play()
+
+					task.delay(0.25, function()
+						instance12:Destroy()
+					end)
+				end)
+			end
+
+			local function createTextButton(parent, arg, arg2)
+				local textButton4 = Instance.new("TextButton")
+				textButton4.Size = UDim2.new(0, v85[35] * v89, v85[119], 17 * v89)
+				textButton4.AnchorPoint = Vector2.new(1, 0.5)
+				textButton4.Position = UDim2.new(1, -9 * v89, 0, arg)
+				textButton4.BackgroundColor3 = color14
+				textButton4.BackgroundTransparency = v85[39]
+				textButton4.BorderSizePixel = 0
+				textButton4.Text = ""
+				textButton4.AutoButtonColor = v85[200]
+				textButton4.Parent = parent
+				createUICorner(textButton4, 100)
+				local v92 = createUIStroke(textButton4, 1, color16, v85[80])
+				local frame12 = Instance.new("Frame")
+				frame12.Size = UDim2.new(0, v85[124] * v89, 0, 11 * v89)
+				frame12.Position = UDim2.new(0, 3 * v89, v85[68], -5.5 * v89)
+				frame12.BackgroundColor3 = color
+				frame12.BorderSizePixel = 0
+				frame12.Parent = textButton4
+				createUICorner(frame12, 100)
+				local flag32 = v85[200]
+
+				textButton4.MouseButton1Click:Connect(function()
+					flag32 = not flag32
+					service2:Create(textButton4, TweenInfo.new(v85[11], Enum.EasingStyle.Quad, Enum.EasingDirection.Out), { BackgroundColor3 = flag32 and color9 or color14 }):Play()
+
+					service2:Create(frame12, TweenInfo.new(0.16, Enum.EasingStyle.Quad, Enum.EasingDirection.Out), {
+						Position = flag32 and UDim2.new(1, -14 * v89, v85[68], -5.5 * v89) or UDim2.new(0, v85[53] * v89, 0.5, -v85[104] * v89),
+						BackgroundColor3 = flag32 and color2 or color,
+					}):Play()
+
+					v92.Color = flag32 and color10 or color16
+
+					local tbl28 = {
+						[v85[125]] = "autoCode",
+						["AI Riddle"] = "aiRiddler",
+						["Instant Submit"] = "instantSubmit",
+						["Admin Helper"] = "adminHelperToggle",
+						["Announcement Sender"] = "announcementSender",
+						[v85[84]] = "ahAnchorEnabled",
+						["Instant Buy"] = "ahInstantBuyEnabled",
+						["Auto Buy"] = "ahAutoBuyEnabled",
+						["Retype If Valid"] = v85[128],
+						["Spam Redeem"] = "spamRedeem",
+						["Active Redeemer"] = "codePhaseDetect",
+						[v85[140]] = "notifications",
+						[v85[79]] = v85[141],
+						["Detect Anything as a Code"] = "detectAnythingAsCode",
+						["Type In Manually"] = "manualEntryOnInvalid",
+					}
+
+					if tbl28[arg2] then
+						if n27(v85[31]) < 4282 then
+							tbl24[tbl28[arg2]] = flag32
+
+							if arg2 == v85[140] then
+								flag18 = flag32
+
+								if flag32 then
+									fn40("Notifications", "ON")
+								end
+							end
+
+							if arg2 == "Admin Helper" then
+								if fn32 then
+									fn32(flag32)
+								end
+							end
+
+							if arg2 == v85[65] then
+								if fn36 then
+									fn36(flag32)
+								end
+							end
+
+							if arg2 == "Announcement Sender" then
+								if fn37 then
+									fn37(flag32)
+								end
+							end
+
+							fn53()
+							fn39(arg2 .. " " .. (flag32 and "ON" or v85[42]), flag32 and color5 or color3)
+						else
+							while v85[175] do
+							end
+						end
+					end
+				end)
+
+				if arg2 == "Nova Code Redeemer" and tbl24.autoCode then
+					flag32 = true
+					textButton4.BackgroundColor3 = color9
+					frame12.Position = UDim2.new(1, -14 * v89, 0.5, -5.5 * v89)
+					frame12.BackgroundColor3 = color2
+					v92.Color = color10
+				end
+
+				if arg2 == "AI Riddle" and tbl24.aiRiddler then
+					flag32 = true
+					textButton4.BackgroundColor3 = color9
+					frame12.Position = UDim2.new(1, -v85[164] * v89, 0.5, -5.5 * v89)
+					frame12.BackgroundColor3 = color2
+					v92.Color = color10
+				end
+
+				if arg2 == v85[6] and tbl24.instantSubmit then
+					flag32 = v85[175]
+					textButton4.BackgroundColor3 = color9
+					frame12.Position = UDim2.new(v85[13], -14 * v89, 0.5, -v85[104] * v89)
+					frame12.BackgroundColor3 = color2
+					v92.Color = color10
+				end
+
+				if arg2 == v85[140] and tbl24.notifications then
+					flag32 = v85[175]
+					flag18 = true
+					textButton4.BackgroundColor3 = color9
+					frame12.Position = UDim2.new(v85[13], -14 * v89, 0.5, -5.5 * v89)
+					frame12.BackgroundColor3 = color2
+					v92.Color = color10
+				end
+
+				if arg2 == "Manual Mode" and tbl24.manualMode then
+					flag32 = v85[175]
+					textButton4.BackgroundColor3 = color9
+					frame12.Position = UDim2.new(1, -v85[164] * v89, 0.5, -5.5 * v89)
+					frame12.BackgroundColor3 = color2
+					v92.Color = color10
+				end
+
+				if arg2 == "Retype If Valid" and tbl24.retypeIfValid then
+					flag32 = true
+					textButton4.BackgroundColor3 = color9
+					frame12.Position = UDim2.new(1, -14 * v89, 0.5, -5.5 * v89)
+					frame12.BackgroundColor3 = color2
+					v92.Color = color10
+				end
+
+				if arg2 == v85[120] and tbl24.spamRedeem then
+					flag32 = true
+					textButton4.BackgroundColor3 = color9
+					frame12.Position = UDim2.new(1, -14 * v89, 0.5, -v85[104] * v89)
+					frame12.BackgroundColor3 = color2
+					v92.Color = color10
+				end
+
+				if arg2 == "Active Redeemer" and tbl24.codePhaseDetect then
+					flag32 = true
+					textButton4.BackgroundColor3 = color9
+					frame12.Position = UDim2.new(1, -v85[164] * v89, v85[68], -5.5 * v89)
+					frame12.BackgroundColor3 = color2
+					v92.Color = color10
+				end
+
+				if arg2 == "Detect Anything as a Code" and tbl24.detectAnythingAsCode then
+					flag32 = v85[175]
+					textButton4.BackgroundColor3 = color9
+					frame12.Position = UDim2.new(1, -14 * v89, v85[68], -5.5 * v89)
+					frame12.BackgroundColor3 = color2
+					v92.Color = color10
+				end
+
+				if arg2 == "Type In Manually" and tbl24.manua
+... (183 KB left)
